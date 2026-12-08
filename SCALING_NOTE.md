@@ -1,0 +1,6 @@
+# Scaling Note: Inventory Replenishment Agent
+
+- **Cloud deployment:** package the agent as a container (Docker) and run it as a **scheduled daily job** (e.g. Cloud Run job or AWS ECS + EventBridge cron at 1 a.m.). It reads yesterday's sales and stock from the warehouse database, writes recommended POs and `agent_log` to a table, and a planner approves POs before they go to suppliers (human in the loop).
+- **Monitoring:** a dashboard plus alerts when fill rate drops below the target service level, when stockout days spike, or when forecast error (MAE/RMSE per SKU) drifts above its usual range, which usually means alpha needs retuning or demand changed.
+- **Reliability:** retry failed data loads with backoff. If a day's sales or stock data is missing, skip ordering for that SKU, keep the last forecast and flag it instead of acting on bad data. Validate inputs (no negative stock, lead time > 0), and make each run idempotent so a rerun can't double-order.
+- **Cost controls:** per-SKU inventory cap (`MAX_COVER_DAYS`) and a daily or weekly **purchase budget / working-capital limit**. Any PO above a dollar threshold needs manual approval. Track `purchase_spend` and average on-hand value over time.

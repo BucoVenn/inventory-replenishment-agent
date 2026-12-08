@@ -1,0 +1,277 @@
+date,sku,demand,received,on_hand,backorders,short,on_order,ip,target,safety_stock,action,order_qty,day_cost,rationale
+2025-01-29,A-101,53,0,347,0,0,227,347,444,34,ORDER,227,42.35,ORDER 227: IP 347 < target 444 (fcst 51.3/d x 8d + SS 34); stockout projected in 7d; need 97 -> raised to EOQ lot 226; arrives 2025-02-05
+2025-01-30,A-101,53,0,294,0,0,227,521,448,34,WAIT,0,14.7,WAIT: IP 521 >= target 448 (fcst 51.8/d x 8d + SS 34); no stockout projected in next 8d; ordering now would only add holding cost
+2025-01-31,A-101,67,0,227,0,0,227,454,450,32,WAIT,0,11.35,WAIT: IP 454 >= target 450 (fcst 52.1/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-01,A-101,47,0,180,0,0,465,407,487,34,ORDER,238,34.0,ORDER 238: IP 407 < target 487 (fcst 56.6/d x 8d + SS 34); stockout projected in 8d; need 80 -> raised to EOQ lot 238; arrives 2025-02-08
+2025-02-02,A-101,46,0,134,0,0,465,599,465,35,WAIT,0,6.7,WAIT: IP 599 >= target 465 (fcst 53.7/d x 8d + SS 35); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-03,A-101,43,0,91,0,0,465,556,442,31,WAIT,0,4.55,WAIT: IP 556 >= target 442 (fcst 51.4/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-04,A-101,55,0,36,0,0,465,501,422,31,WAIT,0,1.8,WAIT: IP 501 >= target 422 (fcst 48.9/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-05,A-101,59,227,204,0,0,238,442,437,31,WAIT,0,10.2,WAIT: IP 442 >= target 437 (fcst 50.7/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-06,A-101,49,0,155,0,0,469,393,458,32,ORDER,231,32.75,ORDER 231: IP 393 < target 458 (fcst 53.2/d x 8d + SS 32); stockout projected in 8d; need 65 -> raised to EOQ lot 231; arrives 2025-02-13
+2025-02-07,A-101,43,0,112,0,0,469,581,448,32,WAIT,0,5.6,WAIT: IP 581 >= target 448 (fcst 51.9/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-08,A-101,43,238,307,0,0,231,538,427,33,WAIT,0,15.35,WAIT: IP 538 >= target 427 (fcst 49.3/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-09,A-101,55,0,252,0,0,231,483,411,32,WAIT,0,12.6,WAIT: IP 483 >= target 411 (fcst 47.4/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-10,A-101,56,0,196,0,0,454,427,430,32,ORDER,223,34.8,ORDER 223: IP 427 < target 430 (fcst 49.7/d x 8d + SS 32); no stockout projected in next 8d; need 3 -> raised to EOQ lot 223; arrives 2025-02-17
+2025-02-11,A-101,54,0,142,0,0,454,596,445,33,WAIT,0,7.1,WAIT: IP 596 >= target 445 (fcst 51.6/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-12,A-101,45,0,97,0,0,454,551,451,32,WAIT,0,4.85,WAIT: IP 551 >= target 451 (fcst 52.3/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-13,A-101,52,231,276,0,0,223,499,434,33,WAIT,0,13.8,WAIT: IP 499 >= target 434 (fcst 50.1/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-14,A-101,51,0,225,0,0,223,448,437,32,WAIT,0,11.25,WAIT: IP 448 >= target 437 (fcst 50.7/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-15,A-101,52,0,173,0,0,449,396,438,31,ORDER,226,33.65,ORDER 226: IP 396 < target 438 (fcst 50.8/d x 8d + SS 31); stockout projected in 8d; need 42 -> raised to EOQ lot 225; arrives 2025-02-22
+2025-02-16,A-101,57,0,116,0,0,449,565,439,30,WAIT,0,5.8,WAIT: IP 565 >= target 439 (fcst 51.1/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-17,A-101,52,223,287,0,0,226,513,453,30,WAIT,0,14.35,WAIT: IP 513 >= target 453 (fcst 52.9/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-18,A-101,55,0,232,0,0,226,458,451,30,WAIT,0,11.6,WAIT: IP 458 >= target 451 (fcst 52.6/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-19,A-101,51,0,181,0,0,457,407,457,30,ORDER,231,34.05,ORDER 231: IP 407 < target 457 (fcst 53.3/d x 8d + SS 30); stockout projected in 8d; need 50 -> raised to EOQ lot 231; arrives 2025-02-26
+2025-02-20,A-101,52,0,129,0,0,457,586,451,30,WAIT,0,6.45,WAIT: IP 586 >= target 451 (fcst 52.6/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-21,A-101,55,0,74,0,0,457,531,447,28,WAIT,0,3.7,WAIT: IP 531 >= target 447 (fcst 52.4/d x 8d + SS 28); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-22,A-101,38,226,262,0,0,231,493,453,28,WAIT,0,13.1,WAIT: IP 493 >= target 453 (fcst 53.2/d x 8d + SS 28); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-23,A-101,47,0,215,0,0,231,446,420,31,WAIT,0,10.75,WAIT: IP 446 >= target 420 (fcst 48.6/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-24,A-101,46,0,169,0,0,451,400,416,31,ORDER,220,33.45,ORDER 220: IP 400 < target 416 (fcst 48.2/d x 8d + SS 31); no stockout projected in next 8d; need 16 -> raised to EOQ lot 219; arrives 2025-03-03
+2025-02-25,A-101,45,0,124,0,0,451,575,410,30,WAIT,0,6.2,WAIT: IP 575 >= target 410 (fcst 47.5/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-26,A-101,48,231,307,0,0,220,527,404,30,WAIT,0,15.35,WAIT: IP 527 >= target 404 (fcst 46.8/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-27,A-101,62,0,245,0,0,220,465,407,30,WAIT,0,12.25,WAIT: IP 465 >= target 407 (fcst 47.1/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-02-28,A-101,43,0,202,0,0,448,422,446,33,ORDER,228,35.1,ORDER 228: IP 422 < target 446 (fcst 51.6/d x 8d + SS 33); no stockout projected in next 8d; need 24 -> raised to EOQ lot 227; arrives 2025-03-07
+2025-03-01,A-101,58,0,144,0,0,448,592,423,31,WAIT,0,7.2,WAIT: IP 592 >= target 423 (fcst 49.0/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-02,A-101,37,0,107,0,0,448,555,445,31,WAIT,0,5.35,WAIT: IP 555 >= target 445 (fcst 51.7/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-03,A-101,47,220,280,0,0,228,508,411,33,WAIT,0,14.0,WAIT: IP 508 >= target 411 (fcst 47.3/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-04,A-101,51,0,229,0,0,228,457,410,32,WAIT,0,11.45,WAIT: IP 457 >= target 410 (fcst 47.2/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-05,A-101,55,0,174,0,0,448,402,419,32,ORDER,220,33.7,ORDER 220: IP 402 < target 419 (fcst 48.3/d x 8d + SS 32); no stockout projected in next 8d; need 17 -> raised to EOQ lot 220; arrives 2025-03-12
+2025-03-06,A-101,56,0,118,0,0,448,566,434,32,WAIT,0,5.9,WAIT: IP 566 >= target 434 (fcst 50.3/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-07,A-101,56,228,290,0,0,220,510,448,32,WAIT,0,14.5,WAIT: IP 510 >= target 448 (fcst 52.0/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-08,A-101,47,0,243,0,0,220,463,457,31,WAIT,0,12.15,WAIT: IP 463 >= target 457 (fcst 53.2/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-09,A-101,46,0,197,0,0,447,417,442,31,ORDER,227,34.85,ORDER 227: IP 417 < target 442 (fcst 51.4/d x 8d + SS 31); no stockout projected in next 8d; need 25 -> raised to EOQ lot 227; arrives 2025-03-16
+2025-03-10,A-101,57,0,140,0,0,447,587,429,31,WAIT,0,7.0,WAIT: IP 587 >= target 429 (fcst 49.8/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-11,A-101,48,0,92,0,0,447,539,446,31,WAIT,0,4.6,WAIT: IP 539 >= target 446 (fcst 51.9/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-12,A-101,40,220,272,0,0,227,499,437,31,WAIT,0,13.6,WAIT: IP 499 >= target 437 (fcst 50.7/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-13,A-101,41,0,231,0,0,227,458,412,32,WAIT,0,11.55,WAIT: IP 458 >= target 412 (fcst 47.5/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-14,A-101,43,0,188,0,0,227,415,397,32,WAIT,0,9.4,WAIT: IP 415 >= target 397 (fcst 45.6/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-15,A-101,54,0,134,0,0,439,361,390,32,ORDER,212,31.7,ORDER 212: IP 361 < target 390 (fcst 44.8/d x 8d + SS 32); no stockout projected in next 8d; need 29 -> raised to EOQ lot 212; arrives 2025-03-22
+2025-03-16,A-101,51,227,310,0,0,212,522,414,33,WAIT,0,15.5,WAIT: IP 522 >= target 414 (fcst 47.6/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-17,A-101,56,0,254,0,0,212,466,422,33,WAIT,0,12.7,WAIT: IP 466 >= target 422 (fcst 48.6/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-18,A-101,47,0,207,0,0,438,419,440,34,ORDER,226,35.35,ORDER 226: IP 419 < target 440 (fcst 50.8/d x 8d + SS 34); no stockout projected in next 8d; need 21 -> raised to EOQ lot 225; arrives 2025-03-25
+2025-03-19,A-101,51,0,156,0,0,438,594,431,34,WAIT,0,7.8,WAIT: IP 594 >= target 431 (fcst 49.7/d x 8d + SS 34); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-20,A-101,55,0,101,0,0,438,539,434,34,WAIT,0,5.05,WAIT: IP 539 >= target 434 (fcst 50.1/d x 8d + SS 34); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-21,A-101,48,0,53,0,0,438,491,446,34,WAIT,0,2.65,WAIT: IP 491 >= target 446 (fcst 51.5/d x 8d + SS 34); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-22,A-101,54,212,211,0,0,451,437,438,34,ORDER,225,35.55,ORDER 225: IP 437 < target 438 (fcst 50.5/d x 8d + SS 34); no stockout projected in next 8d; need 1 -> raised to EOQ lot 225; arrives 2025-03-29
+2025-03-23,A-101,45,0,166,0,0,451,617,444,31,WAIT,0,8.3,WAIT: IP 617 >= target 444 (fcst 51.5/d x 8d + SS 31); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-24,A-101,47,0,119,0,0,451,570,429,32,WAIT,0,5.95,WAIT: IP 570 >= target 429 (fcst 49.6/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-25,A-101,47,226,298,0,0,225,523,422,32,WAIT,0,14.9,WAIT: IP 523 >= target 422 (fcst 48.8/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-26,A-101,40,0,258,0,0,225,483,418,32,WAIT,0,12.9,WAIT: IP 483 >= target 418 (fcst 48.3/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-27,A-101,54,0,204,0,0,225,429,399,33,WAIT,0,10.2,WAIT: IP 429 >= target 399 (fcst 45.8/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-28,A-101,46,0,158,0,0,445,383,417,31,ORDER,220,32.9,ORDER 220: IP 383 < target 417 (fcst 48.2/d x 8d + SS 31); stockout projected in 8d; need 34 -> raised to EOQ lot 220; arrives 2025-04-04
+2025-03-29,A-101,50,225,333,0,0,220,553,410,30,WAIT,0,16.65,WAIT: IP 553 >= target 410 (fcst 47.6/d x 8d + SS 30); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-30,A-101,54,0,279,0,0,220,499,415,29,WAIT,0,13.95,WAIT: IP 499 >= target 415 (fcst 48.3/d x 8d + SS 29); no stockout projected in next 8d; ordering now would only add holding cost
+2025-03-31,A-101,54,0,225,0,0,220,445,426,26,WAIT,0,11.25,WAIT: IP 445 >= target 426 (fcst 50.0/d x 8d + SS 26); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-01,A-101,55,0,170,0,0,447,390,436,26,ORDER,227,33.5,ORDER 227: IP 390 < target 436 (fcst 51.2/d x 8d + SS 26); stockout projected in 8d; need 46 -> raised to EOQ lot 226; arrives 2025-04-08
+2025-04-02,A-101,49,0,121,0,0,447,568,445,26,WAIT,0,6.05,WAIT: IP 568 >= target 445 (fcst 52.3/d x 8d + SS 26); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-03,A-101,47,0,74,0,0,447,521,437,26,WAIT,0,3.7,WAIT: IP 521 >= target 437 (fcst 51.3/d x 8d + SS 26); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-04,A-101,49,220,245,0,0,227,472,426,26,WAIT,0,12.25,WAIT: IP 472 >= target 426 (fcst 50.0/d x 8d + SS 26); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-05,A-101,37,0,208,0,0,227,435,423,25,WAIT,0,10.4,WAIT: IP 435 >= target 423 (fcst 49.7/d x 8d + SS 25); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-06,A-101,38,0,170,0,0,227,397,394,27,WAIT,0,8.5,WAIT: IP 397 >= target 394 (fcst 45.9/d x 8d + SS 27); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-07,A-101,39,0,131,0,0,436,358,376,28,ORDER,209,31.55,ORDER 209: IP 358 < target 376 (fcst 43.5/d x 8d + SS 28); no stockout projected in next 8d; need 18 -> raised to EOQ lot 209; arrives 2025-04-14
+2025-04-08,A-101,42,227,316,0,0,209,525,364,27,WAIT,0,15.8,WAIT: IP 525 >= target 364 (fcst 42.2/d x 8d + SS 27); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-09,A-101,53,0,263,0,0,209,472,364,27,WAIT,0,13.15,WAIT: IP 472 >= target 364 (fcst 42.1/d x 8d + SS 27); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-10,A-101,43,0,220,0,0,209,429,390,27,WAIT,0,11.0,WAIT: IP 429 >= target 390 (fcst 45.4/d x 8d + SS 27); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-11,A-101,47,0,173,0,0,421,382,384,27,ORDER,212,33.65,ORDER 212: IP 382 < target 384 (fcst 44.7/d x 8d + SS 27); no stockout projected in next 8d; need 2 -> raised to EOQ lot 211; arrives 2025-04-18
+2025-04-12,A-101,60,0,113,0,0,421,534,390,27,WAIT,0,5.65,WAIT: IP 534 >= target 390 (fcst 45.4/d x 8d + SS 27); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-13,A-101,47,0,66,0,0,421,487,427,28,WAIT,0,3.3,WAIT: IP 487 >= target 427 (fcst 49.8/d x 8d + SS 28); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-14,A-101,56,209,219,0,0,212,431,420,28,WAIT,0,10.95,WAIT: IP 431 >= target 420 (fcst 48.9/d x 8d + SS 28); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-15,A-101,43,0,176,0,0,438,388,437,28,ORDER,226,33.8,ORDER 226: IP 388 < target 437 (fcst 51.1/d x 8d + SS 28); stockout projected in 8d; need 49 -> raised to EOQ lot 226; arrives 2025-04-22
+2025-04-16,A-101,48,0,128,0,0,438,566,418,29,WAIT,0,6.4,WAIT: IP 566 >= target 418 (fcst 48.6/d x 8d + SS 29); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-17,A-101,42,0,86,0,0,438,524,417,29,WAIT,0,4.3,WAIT: IP 524 >= target 417 (fcst 48.4/d x 8d + SS 29); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-18,A-101,47,212,251,0,0,226,477,401,29,WAIT,0,12.55,WAIT: IP 477 >= target 401 (fcst 46.5/d x 8d + SS 29); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-19,A-101,57,0,194,0,0,226,420,402,29,WAIT,0,9.7,WAIT: IP 420 >= target 402 (fcst 46.7/d x 8d + SS 29); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-20,A-101,36,0,158,0,0,450,384,428,30,ORDER,224,32.9,ORDER 224: IP 384 < target 428 (fcst 49.8/d x 8d + SS 30); stockout projected in 8d; need 44 -> raised to EOQ lot 223; arrives 2025-04-27
+2025-04-21,A-101,53,0,105,0,0,450,555,397,32,WAIT,0,5.25,WAIT: IP 555 >= target 397 (fcst 45.6/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-22,A-101,52,226,279,0,0,224,503,416,33,WAIT,0,13.95,WAIT: IP 503 >= target 416 (fcst 47.8/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-23,A-101,45,0,234,0,0,224,458,426,33,WAIT,0,11.7,WAIT: IP 458 >= target 426 (fcst 49.1/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-24,A-101,38,0,196,0,0,224,420,415,32,WAIT,0,9.8,WAIT: IP 420 >= target 415 (fcst 47.9/d x 8d + SS 32); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-25,A-101,51,0,145,0,0,436,369,392,33,ORDER,212,32.25,ORDER 212: IP 369 < target 392 (fcst 44.9/d x 8d + SS 33); no stockout projected in next 8d; need 23 -> raised to EOQ lot 212; arrives 2025-05-02
+2025-04-26,A-101,46,0,99,0,0,436,535,407,33,WAIT,0,4.95,WAIT: IP 535 >= target 407 (fcst 46.7/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-27,A-101,52,224,271,0,0,212,483,405,33,WAIT,0,13.55,WAIT: IP 483 >= target 405 (fcst 46.5/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-28,A-101,50,0,221,0,0,212,433,418,33,WAIT,0,11.05,WAIT: IP 433 >= target 418 (fcst 48.2/d x 8d + SS 33); no stockout projected in next 8d; ordering now would only add holding cost
+2025-04-29,A-101,63,0,158,0,0,433,370,423,33,ORDER,221,32.9,ORDER 221: IP 370 < target 423 (fcst 48.7/d x 8d + SS 33); stockout projected in 8d; need 53 -> raised to EOQ lot 221; arrives 2025-05-06
+2025-04-30,A-101,48,0,110,0,0,433,543,459,35,WAIT,0,5.5,WAIT: IP 543 >= target 459 (fcst 53.0/d x 8d + SS 35); no stockout projected in next 8d; ordering now would only add holding cost
+2025-01-29,B-202,35,0,215,0,0,138,215,215,35,ORDER,138,42.2,ORDER 138: IP 215 < target 215 (fcst 30.0/d x 6d + SS 35); no stockout projected in next 6d; need 0 -> raised to EOQ lot 137; arrives 2025-02-03
+2025-01-30,B-202,31,0,184,0,0,138,322,224,35,WAIT,0,14.72,WAIT: IP 322 >= target 224 (fcst 31.5/d x 6d + SS 35); no stockout projected in next 6d; ordering now would only add holding cost
+2025-01-31,B-202,39,0,145,0,0,138,283,223,34,WAIT,0,11.6,WAIT: IP 283 >= target 223 (fcst 31.4/d x 6d + SS 34); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-01,B-202,35,0,110,0,0,138,248,235,33,WAIT,0,8.8,WAIT: IP 248 >= target 235 (fcst 33.7/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-02,B-202,22,0,88,0,0,284,226,235,31,ORDER,146,32.04,ORDER 146: IP 226 < target 235 (fcst 34.1/d x 6d + SS 31); no stockout projected in next 6d; need 9 -> raised to EOQ lot 146; arrives 2025-02-07
+2025-02-03,B-202,28,138,198,0,0,146,344,215,32,WAIT,0,15.84,WAIT: IP 344 >= target 215 (fcst 30.4/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-04,B-202,30,0,168,0,0,146,314,210,32,WAIT,0,13.44,WAIT: IP 314 >= target 210 (fcst 29.7/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-05,B-202,39,0,129,0,0,146,275,211,32,WAIT,0,10.32,WAIT: IP 275 >= target 211 (fcst 29.8/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-06,B-202,31,0,98,0,0,146,244,227,32,WAIT,0,7.84,WAIT: IP 244 >= target 227 (fcst 32.6/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-07,B-202,45,146,199,0,0,142,199,224,31,ORDER,142,40.92,ORDER 142: IP 199 < target 224 (fcst 32.1/d x 6d + SS 31); no stockout projected in next 6d; need 25 -> raised to EOQ lot 142; arrives 2025-02-12
+2025-02-08,B-202,38,0,161,0,0,142,303,249,33,WAIT,0,12.88,WAIT: IP 303 >= target 249 (fcst 36.0/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-09,B-202,24,0,137,0,0,142,279,252,33,WAIT,0,10.96,WAIT: IP 279 >= target 252 (fcst 36.6/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-10,B-202,25,0,112,0,0,142,254,230,33,WAIT,0,8.96,WAIT: IP 254 >= target 230 (fcst 32.8/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-11,B-202,26,0,86,0,0,142,228,216,33,WAIT,0,6.88,WAIT: IP 228 >= target 216 (fcst 30.5/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-12,B-202,41,142,187,0,0,135,187,208,34,ORDER,135,39.96,ORDER 135: IP 187 < target 208 (fcst 29.1/d x 6d + SS 34); no stockout projected in next 6d; need 21 -> raised to EOQ lot 135; arrives 2025-02-17
+2025-02-13,B-202,26,0,161,0,0,135,296,230,34,WAIT,0,12.88,WAIT: IP 296 >= target 230 (fcst 32.7/d x 6d + SS 34); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-14,B-202,44,0,117,0,0,135,252,219,35,WAIT,0,9.36,WAIT: IP 252 >= target 219 (fcst 30.7/d x 6d + SS 35); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-15,B-202,35,0,82,0,0,283,217,242,34,ORDER,148,31.56,ORDER 148: IP 217 < target 242 (fcst 34.7/d x 6d + SS 34); no stockout projected in next 6d; need 25 -> raised to EOQ lot 147; arrives 2025-02-20
+2025-02-16,B-202,35,0,47,0,0,283,330,242,33,WAIT,0,3.76,WAIT: IP 330 >= target 242 (fcst 34.8/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-17,B-202,32,135,150,0,0,148,298,242,33,WAIT,0,12.0,WAIT: IP 298 >= target 242 (fcst 34.8/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-18,B-202,29,0,121,0,0,148,269,236,32,WAIT,0,9.68,WAIT: IP 269 >= target 236 (fcst 34.0/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-19,B-202,30,0,91,0,0,148,239,227,32,WAIT,0,7.28,WAIT: IP 239 >= target 227 (fcst 32.5/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-20,B-202,27,148,212,0,0,141,212,221,31,ORDER,141,41.96,ORDER 141: IP 212 < target 221 (fcst 31.7/d x 6d + SS 31); no stockout projected in next 6d; need 9 -> raised to EOQ lot 141; arrives 2025-02-25
+2025-02-21,B-202,42,0,170,0,0,141,311,211,29,WAIT,0,13.6,WAIT: IP 311 >= target 211 (fcst 30.3/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-22,B-202,38,0,132,0,0,141,273,232,29,WAIT,0,10.56,WAIT: IP 273 >= target 232 (fcst 33.8/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-23,B-202,24,0,108,0,0,141,249,239,29,WAIT,0,8.64,WAIT: IP 249 >= target 239 (fcst 35.1/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-24,B-202,24,0,84,0,0,141,225,220,30,WAIT,0,6.72,WAIT: IP 225 >= target 220 (fcst 31.8/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-25,B-202,31,141,194,0,0,136,194,207,30,ORDER,136,40.52,ORDER 136: IP 194 < target 207 (fcst 29.4/d x 6d + SS 30); no stockout projected in next 6d; need 13 -> raised to EOQ lot 136; arrives 2025-03-02
+2025-02-26,B-202,38,0,156,0,0,136,292,209,30,WAIT,0,12.48,WAIT: IP 292 >= target 209 (fcst 29.9/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-27,B-202,31,0,125,0,0,136,261,224,30,WAIT,0,10.0,WAIT: IP 261 >= target 224 (fcst 32.3/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-02-28,B-202,39,0,86,0,0,278,222,222,30,ORDER,142,31.88,ORDER 142: IP 222 < target 222 (fcst 31.9/d x 6d + SS 30); no stockout projected in next 6d; need 0 -> raised to EOQ lot 141; arrives 2025-03-05
+2025-03-01,B-202,41,0,45,0,0,278,323,235,30,WAIT,0,3.6,WAIT: IP 323 >= target 235 (fcst 34.1/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-02,B-202,37,136,144,0,0,142,286,248,31,WAIT,0,11.52,WAIT: IP 286 >= target 248 (fcst 36.1/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-03,B-202,31,0,113,0,0,142,255,248,29,WAIT,0,9.04,WAIT: IP 255 >= target 248 (fcst 36.4/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-04,B-202,28,0,85,0,0,290,227,238,29,ORDER,148,31.8,ORDER 148: IP 227 < target 238 (fcst 34.8/d x 6d + SS 29); no stockout projected in next 6d; need 11 -> raised to EOQ lot 147; arrives 2025-03-09
+2025-03-05,B-202,36,142,191,0,0,148,339,226,30,WAIT,0,15.28,WAIT: IP 339 >= target 226 (fcst 32.7/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-06,B-202,32,0,159,0,0,148,307,232,29,WAIT,0,12.72,WAIT: IP 307 >= target 232 (fcst 33.7/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-07,B-202,48,0,111,0,0,148,259,229,29,WAIT,0,8.88,WAIT: IP 259 >= target 229 (fcst 33.2/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-08,B-202,41,0,70,0,0,302,218,256,30,ORDER,154,30.6,ORDER 154: IP 218 < target 256 (fcst 37.6/d x 6d + SS 30); stockout projected in 6d; need 38 -> raised to EOQ lot 153; arrives 2025-03-13
+2025-03-09,B-202,24,148,194,0,0,154,348,262,30,WAIT,0,15.52,WAIT: IP 348 >= target 262 (fcst 38.7/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-10,B-202,23,0,171,0,0,154,325,236,30,WAIT,0,13.68,WAIT: IP 325 >= target 236 (fcst 34.3/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-11,B-202,38,0,133,0,0,154,287,216,31,WAIT,0,10.64,WAIT: IP 287 >= target 216 (fcst 30.9/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-12,B-202,39,0,94,0,0,154,248,229,31,WAIT,0,7.52,WAIT: IP 248 >= target 229 (fcst 33.0/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-13,B-202,29,154,219,0,0,148,219,239,30,ORDER,148,42.52,ORDER 148: IP 219 < target 239 (fcst 34.8/d x 6d + SS 30); no stockout projected in next 6d; need 20 -> raised to EOQ lot 148; arrives 2025-03-18
+2025-03-14,B-202,38,0,181,0,0,148,329,229,30,WAIT,0,14.48,WAIT: IP 329 >= target 229 (fcst 33.1/d x 6d + SS 30); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-15,B-202,47,0,134,0,0,148,282,236,29,WAIT,0,10.72,WAIT: IP 282 >= target 236 (fcst 34.5/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-16,B-202,24,0,110,0,0,303,258,260,30,ORDER,155,33.8,ORDER 155: IP 258 < target 260 (fcst 38.3/d x 6d + SS 30); no stockout projected in next 6d; need 2 -> raised to EOQ lot 155; arrives 2025-03-21
+2025-03-17,B-202,26,0,84,0,0,303,387,236,32,WAIT,0,6.72,WAIT: IP 387 >= target 236 (fcst 34.0/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-18,B-202,33,148,199,0,0,155,354,222,33,WAIT,0,15.92,WAIT: IP 354 >= target 222 (fcst 31.6/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-19,B-202,28,0,171,0,0,155,326,225,33,WAIT,0,13.68,WAIT: IP 326 >= target 225 (fcst 32.0/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-20,B-202,30,0,141,0,0,155,296,218,33,WAIT,0,11.28,WAIT: IP 296 >= target 218 (fcst 30.8/d x 6d + SS 33); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-21,B-202,39,155,257,0,0,0,257,216,32,WAIT,0,20.56,WAIT: IP 257 >= target 216 (fcst 30.6/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-22,B-202,42,0,215,0,0,144,215,230,32,ORDER,144,42.2,ORDER 144: IP 215 < target 230 (fcst 33.1/d x 6d + SS 32); no stockout projected in next 6d; need 15 -> raised to EOQ lot 144; arrives 2025-03-27
+2025-03-23,B-202,37,0,178,0,0,144,322,247,32,WAIT,0,14.24,WAIT: IP 322 >= target 247 (fcst 35.8/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-24,B-202,30,0,148,0,0,144,292,248,31,WAIT,0,11.84,WAIT: IP 292 >= target 248 (fcst 36.1/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-25,B-202,33,0,115,0,0,144,259,237,31,WAIT,0,9.2,WAIT: IP 259 >= target 237 (fcst 34.3/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-26,B-202,20,0,95,0,0,144,239,234,31,WAIT,0,7.6,WAIT: IP 239 >= target 234 (fcst 33.9/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-27,B-202,30,144,209,0,0,137,209,211,32,ORDER,137,41.72,ORDER 137: IP 209 < target 211 (fcst 29.7/d x 6d + SS 32); no stockout projected in next 6d; need 2 -> raised to EOQ lot 136; arrives 2025-04-01
+2025-03-28,B-202,36,0,173,0,0,137,310,211,32,WAIT,0,13.84,WAIT: IP 310 >= target 211 (fcst 29.8/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-29,B-202,34,0,139,0,0,137,276,222,32,WAIT,0,11.12,WAIT: IP 276 >= target 222 (fcst 31.7/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-30,B-202,26,0,113,0,0,137,250,226,32,WAIT,0,9.04,WAIT: IP 250 >= target 226 (fcst 32.4/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-03-31,B-202,28,0,85,0,0,137,222,215,32,WAIT,0,6.8,WAIT: IP 222 >= target 215 (fcst 30.5/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-01,B-202,35,137,187,0,0,137,187,210,32,ORDER,137,39.96,ORDER 137: IP 187 < target 210 (fcst 29.7/d x 6d + SS 32); no stockout projected in next 6d; need 23 -> raised to EOQ lot 136; arrives 2025-04-06
+2025-04-02,B-202,23,0,164,0,0,137,301,220,32,WAIT,0,13.12,WAIT: IP 301 >= target 220 (fcst 31.3/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-03,B-202,30,0,134,0,0,137,271,205,32,WAIT,0,10.72,WAIT: IP 271 >= target 205 (fcst 28.8/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-04,B-202,38,0,96,0,0,137,233,207,32,WAIT,0,7.68,WAIT: IP 233 >= target 207 (fcst 29.2/d x 6d + SS 32); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-05,B-202,38,0,58,0,0,279,195,222,31,ORDER,142,29.64,ORDER 142: IP 195 < target 222 (fcst 31.8/d x 6d + SS 31); no stockout projected in next 6d; need 27 -> raised to EOQ lot 141; arrives 2025-04-10
+2025-04-06,B-202,35,137,160,0,0,142,302,233,31,WAIT,0,12.8,WAIT: IP 302 >= target 233 (fcst 33.7/d x 6d + SS 31); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-07,B-202,33,0,127,0,0,142,269,233,29,WAIT,0,10.16,WAIT: IP 269 >= target 233 (fcst 34.1/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-08,B-202,37,0,90,0,0,142,232,230,28,WAIT,0,7.2,WAIT: IP 232 >= target 230 (fcst 33.7/d x 6d + SS 28); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-09,B-202,29,0,61,0,0,290,203,236,27,ORDER,148,29.88,ORDER 148: IP 203 < target 236 (fcst 34.7/d x 6d + SS 27); stockout projected in 6d; need 33 -> raised to EOQ lot 147; arrives 2025-04-14
+2025-04-10,B-202,27,142,176,0,0,148,324,225,27,WAIT,0,14.08,WAIT: IP 324 >= target 225 (fcst 33.0/d x 6d + SS 27); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-11,B-202,39,0,137,0,0,148,285,214,27,WAIT,0,10.96,WAIT: IP 285 >= target 214 (fcst 31.2/d x 6d + SS 27); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-12,B-202,41,0,96,0,0,148,244,229,28,WAIT,0,7.68,WAIT: IP 244 >= target 229 (fcst 33.5/d x 6d + SS 28); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-13,B-202,31,0,65,0,0,298,213,241,27,ORDER,150,30.2,ORDER 150: IP 213 < target 241 (fcst 35.8/d x 6d + SS 27); stockout projected in 6d; need 28 -> raised to EOQ lot 150; arrives 2025-04-18
+2025-04-14,B-202,25,148,188,0,0,150,338,231,24,WAIT,0,15.04,WAIT: IP 338 >= target 231 (fcst 34.3/d x 6d + SS 24); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-15,B-202,30,0,158,0,0,150,308,214,25,WAIT,0,12.64,WAIT: IP 308 >= target 214 (fcst 31.5/d x 6d + SS 25); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-16,B-202,31,0,127,0,0,150,277,211,25,WAIT,0,10.16,WAIT: IP 277 >= target 211 (fcst 31.1/d x 6d + SS 25); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-17,B-202,43,0,84,0,0,150,234,211,25,WAIT,0,6.72,WAIT: IP 234 >= target 211 (fcst 31.1/d x 6d + SS 25); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-18,B-202,49,150,185,0,0,148,185,234,26,ORDER,148,39.8,ORDER 148: IP 185 < target 234 (fcst 34.6/d x 6d + SS 26); stockout projected in 6d; need 49 -> raised to EOQ lot 147; arrives 2025-04-23
+2025-04-19,B-202,36,0,149,0,0,148,297,261,28,WAIT,0,11.92,WAIT: IP 297 >= target 261 (fcst 38.9/d x 6d + SS 28); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-20,B-202,29,0,120,0,0,148,268,255,27,WAIT,0,9.6,WAIT: IP 268 >= target 255 (fcst 38.1/d x 6d + SS 27); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-21,B-202,23,0,97,0,0,148,245,240,28,WAIT,0,7.76,WAIT: IP 245 >= target 240 (fcst 35.3/d x 6d + SS 28); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-22,B-202,27,0,70,0,0,289,218,219,29,ORDER,141,30.6,ORDER 141: IP 218 < target 219 (fcst 31.6/d x 6d + SS 29); no stockout projected in next 6d; need 1 -> raised to EOQ lot 141; arrives 2025-04-27
+2025-04-23,B-202,32,148,186,0,0,141,327,211,29,WAIT,0,14.88,WAIT: IP 327 >= target 211 (fcst 30.2/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-24,B-202,36,0,150,0,0,141,291,212,27,WAIT,0,12.0,WAIT: IP 291 >= target 212 (fcst 30.8/d x 6d + SS 27); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-25,B-202,36,0,114,0,0,141,255,222,27,WAIT,0,9.12,WAIT: IP 255 >= target 222 (fcst 32.3/d x 6d + SS 27); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-26,B-202,37,0,77,0,0,286,218,228,27,ORDER,145,31.16,ORDER 145: IP 218 < target 228 (fcst 33.4/d x 6d + SS 27); no stockout projected in next 6d; need 10 -> raised to EOQ lot 145; arrives 2025-05-01
+2025-04-27,B-202,19,141,199,0,0,145,344,234,27,WAIT,0,15.92,WAIT: IP 344 >= target 234 (fcst 34.5/d x 6d + SS 27); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-28,B-202,29,0,170,0,0,145,315,209,29,WAIT,0,13.6,WAIT: IP 315 >= target 209 (fcst 29.9/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-29,B-202,25,0,145,0,0,145,290,207,29,WAIT,0,11.6,WAIT: IP 290 >= target 207 (fcst 29.6/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-04-30,B-202,27,0,118,0,0,145,263,199,29,WAIT,0,9.44,WAIT: IP 263 >= target 199 (fcst 28.2/d x 6d + SS 29); no stockout projected in next 6d; ordering now would only add holding cost
+2025-01-29,C-303,14,0,136,0,0,70,136,193,33,ORDER,70,45.4,ORDER 70: IP 136 < target 193 (fcst 14.5/d x 11d + SS 33); stockout projected in 10d; need 57 -> raised to EOQ lot 70; arrives 2025-02-08
+2025-01-30,C-303,14,0,122,0,0,70,192,190,32,WAIT,0,18.3,WAIT: IP 192 >= target 190 (fcst 14.4/d x 11d + SS 32); no stockout projected in next 11d; ordering now would only add holding cost
+2025-01-31,C-303,11,0,111,0,0,139,181,189,32,ORDER,69,41.65,ORDER 69: IP 181 < target 189 (fcst 14.3/d x 11d + SS 32); no stockout projected in next 11d; need 8 -> raised to EOQ lot 69; arrives 2025-02-10
+2025-02-01,C-303,15,0,96,0,0,139,235,178,32,WAIT,0,14.4,WAIT: IP 235 >= target 178 (fcst 13.3/d x 11d + SS 32); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-02,C-303,14,0,82,0,0,139,221,183,32,WAIT,0,12.3,WAIT: IP 221 >= target 183 (fcst 13.8/d x 11d + SS 32); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-03,C-303,23,0,59,0,0,139,198,180,27,WAIT,0,8.85,WAIT: IP 198 >= target 180 (fcst 13.9/d x 11d + SS 27); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-04,C-303,21,0,38,0,0,214,177,211,29,ORDER,75,30.7,ORDER 75: IP 177 < target 211 (fcst 16.6/d x 11d + SS 29); stockout projected in 3d; need 34 -> raised to EOQ lot 74; arrives 2025-02-14
+2025-02-05,C-303,16,0,22,0,0,214,236,226,29,WAIT,0,3.3,WAIT: IP 236 >= target 226 (fcst 17.9/d x 11d + SS 29); stockout projected in 2d; ordering now would only add holding cost
+2025-02-06,C-303,11,0,11,0,0,214,225,217,27,WAIT,0,1.65,WAIT: IP 225 >= target 217 (fcst 17.3/d x 11d + SS 27); stockout projected in 1d; ordering now would only add holding cost
+2025-02-07,C-303,10,0,1,0,0,214,215,194,24,WAIT,0,0.15,WAIT: IP 215 >= target 194 (fcst 15.4/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-08,C-303,19,70,52,0,0,144,196,175,23,WAIT,0,7.8,WAIT: IP 196 >= target 175 (fcst 13.8/d x 11d + SS 23); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-09,C-303,16,0,36,0,0,216,180,193,24,ORDER,72,30.4,ORDER 72: IP 180 < target 193 (fcst 15.4/d x 11d + SS 24); no stockout projected in next 11d; need 13 -> raised to EOQ lot 72; arrives 2025-02-19
+2025-02-10,C-303,17,69,88,0,0,147,235,195,24,WAIT,0,13.2,WAIT: IP 235 >= target 195 (fcst 15.6/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-11,C-303,8,0,80,0,0,147,227,198,22,WAIT,0,12.0,WAIT: IP 227 >= target 198 (fcst 16.0/d x 11d + SS 22); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-12,C-303,19,0,61,0,0,147,208,173,23,WAIT,0,9.15,WAIT: IP 208 >= target 173 (fcst 13.6/d x 11d + SS 23); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-13,C-303,17,0,44,0,0,219,191,191,24,ORDER,72,31.6,ORDER 72: IP 191 < target 191 (fcst 15.2/d x 11d + SS 24); no stockout projected in next 11d; need 0 -> raised to EOQ lot 71; arrives 2025-02-23
+2025-02-14,C-303,11,75,108,0,0,144,252,197,24,WAIT,0,16.2,WAIT: IP 252 >= target 197 (fcst 15.8/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-15,C-303,13,0,95,0,0,144,239,182,24,WAIT,0,14.25,WAIT: IP 239 >= target 182 (fcst 14.3/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-16,C-303,16,0,79,0,0,144,223,178,24,WAIT,0,11.85,WAIT: IP 223 >= target 178 (fcst 13.9/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-17,C-303,15,0,64,0,0,144,208,184,24,WAIT,0,9.6,WAIT: IP 208 >= target 184 (fcst 14.5/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-18,C-303,14,0,50,0,0,144,194,185,24,WAIT,0,7.5,WAIT: IP 194 >= target 185 (fcst 14.7/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-19,C-303,15,72,107,0,0,142,179,183,24,ORDER,70,41.05,ORDER 70: IP 179 < target 183 (fcst 14.5/d x 11d + SS 24); no stockout projected in next 11d; need 4 -> raised to EOQ lot 69; arrives 2025-03-01
+2025-02-20,C-303,14,0,93,0,0,142,235,185,24,WAIT,0,13.95,WAIT: IP 235 >= target 185 (fcst 14.6/d x 11d + SS 24); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-21,C-303,16,0,77,0,0,142,219,182,23,WAIT,0,11.55,WAIT: IP 219 >= target 182 (fcst 14.4/d x 11d + SS 23); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-22,C-303,21,0,56,0,0,142,198,187,23,WAIT,0,8.4,WAIT: IP 198 >= target 187 (fcst 14.9/d x 11d + SS 23); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-23,C-303,5,72,123,0,0,145,193,208,24,ORDER,75,43.45,ORDER 75: IP 193 < target 208 (fcst 16.7/d x 11d + SS 24); no stockout projected in next 11d; need 15 -> raised to EOQ lot 75; arrives 2025-03-05
+2025-02-24,C-303,15,0,108,0,0,145,253,173,27,WAIT,0,16.2,WAIT: IP 253 >= target 173 (fcst 13.2/d x 11d + SS 27); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-25,C-303,16,0,92,0,0,145,237,179,28,WAIT,0,13.8,WAIT: IP 237 >= target 179 (fcst 13.8/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-26,C-303,17,0,75,0,0,145,220,186,28,WAIT,0,11.25,WAIT: IP 220 >= target 186 (fcst 14.4/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-27,C-303,14,0,61,0,0,145,206,195,28,WAIT,0,9.15,WAIT: IP 206 >= target 195 (fcst 15.2/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-02-28,C-303,9,0,52,0,0,145,197,191,28,WAIT,0,7.8,WAIT: IP 197 >= target 191 (fcst 14.8/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-01,C-303,17,70,105,0,0,75,180,172,28,WAIT,0,15.75,WAIT: IP 180 >= target 172 (fcst 13.1/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-02,C-303,23,0,82,0,0,144,157,186,29,ORDER,69,37.3,ORDER 69: IP 157 < target 186 (fcst 14.3/d x 11d + SS 29); no stockout projected in next 11d; need 29 -> raised to EOQ lot 69; arrives 2025-03-12
+2025-03-03,C-303,10,0,72,0,0,220,216,216,31,ORDER,76,35.8,ORDER 76: IP 216 < target 216 (fcst 16.9/d x 11d + SS 31); no stockout projected in next 11d; need 0 -> raised to EOQ lot 75; arrives 2025-03-13
+2025-03-04,C-303,20,0,52,0,0,220,272,193,30,WAIT,0,7.8,WAIT: IP 272 >= target 193 (fcst 14.8/d x 11d + SS 30); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-05,C-303,15,75,112,0,0,145,257,210,30,WAIT,0,16.8,WAIT: IP 257 >= target 210 (fcst 16.4/d x 11d + SS 30); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-06,C-303,16,0,96,0,0,145,241,205,30,WAIT,0,14.4,WAIT: IP 241 >= target 205 (fcst 16.0/d x 11d + SS 30); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-07,C-303,12,0,84,0,0,145,229,205,29,WAIT,0,12.6,WAIT: IP 229 >= target 205 (fcst 16.0/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-08,C-303,15,0,69,0,0,145,214,191,29,WAIT,0,10.35,WAIT: IP 214 >= target 191 (fcst 14.8/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-09,C-303,22,0,47,0,0,145,192,191,28,WAIT,0,7.05,WAIT: IP 192 >= target 191 (fcst 14.8/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-10,C-303,19,0,28,0,0,221,173,216,29,ORDER,76,29.2,ORDER 76: IP 173 < target 216 (fcst 17.0/d x 11d + SS 29); stockout projected in 11d; need 43 -> raised to EOQ lot 75; arrives 2025-03-20
+2025-03-11,C-303,24,0,4,0,0,221,225,223,29,WAIT,0,0.6,WAIT: IP 225 >= target 223 (fcst 17.6/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-12,C-303,21,69,52,0,0,233,204,243,28,ORDER,81,32.8,ORDER 81: IP 204 < target 243 (fcst 19.5/d x 11d + SS 28); stockout projected in 7d; need 39 -> raised to EOQ lot 81; arrives 2025-03-22
+2025-03-13,C-303,19,76,109,0,0,157,266,247,28,WAIT,0,16.35,WAIT: IP 266 >= target 247 (fcst 20.0/d x 11d + SS 28); stockout projected in 6d; ordering now would only add holding cost
+2025-03-14,C-303,24,0,85,0,0,238,242,244,28,ORDER,81,37.75,ORDER 81: IP 242 < target 244 (fcst 19.7/d x 11d + SS 28); stockout projected in 5d; need 2 -> raised to EOQ lot 81; arrives 2025-03-24
+2025-03-15,C-303,19,0,66,0,0,238,304,258,27,WAIT,0,9.9,WAIT: IP 304 >= target 258 (fcst 21.0/d x 11d + SS 27); stockout projected in 4d; ordering now would only add holding cost
+2025-03-16,C-303,20,0,46,0,0,238,284,252,27,WAIT,0,6.9,WAIT: IP 284 >= target 252 (fcst 20.4/d x 11d + SS 27); stockout projected in 3d; ordering now would only add holding cost
+2025-03-17,C-303,16,0,30,0,0,238,268,250,27,WAIT,0,4.5,WAIT: IP 268 >= target 250 (fcst 20.3/d x 11d + SS 27); stockout projected in 2d; ordering now would only add holding cost
+2025-03-18,C-303,17,0,13,0,0,238,251,237,28,WAIT,0,1.95,WAIT: IP 251 >= target 237 (fcst 19.0/d x 11d + SS 28); stockout projected in 1d; ordering now would only add holding cost
+2025-03-19,C-303,14,0,0,1,1,238,237,230,28,WAIT,0,15.0,WAIT: IP 237 >= target 230 (fcst 18.4/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-20,C-303,21,76,54,0,0,238,216,217,29,ORDER,76,33.1,ORDER 76: IP 216 < target 217 (fcst 17.1/d x 11d + SS 29); no stockout projected in next 11d; need 1 -> raised to EOQ lot 75; arrives 2025-03-30
+2025-03-21,C-303,13,0,41,0,0,238,279,230,29,WAIT,0,6.15,WAIT: IP 279 >= target 230 (fcst 18.3/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-22,C-303,21,81,101,0,0,157,258,213,30,WAIT,0,15.15,WAIT: IP 258 >= target 213 (fcst 16.7/d x 11d + SS 30); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-23,C-303,17,0,84,0,0,157,241,227,29,WAIT,0,12.6,WAIT: IP 241 >= target 227 (fcst 18.0/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-24,C-303,22,81,143,0,0,153,219,220,26,ORDER,77,46.45,ORDER 77: IP 219 < target 220 (fcst 17.7/d x 11d + SS 26); no stockout projected in next 11d; need 1 -> raised to EOQ lot 77; arrives 2025-04-03
+2025-03-25,C-303,21,0,122,0,0,153,275,235,26,WAIT,0,18.3,WAIT: IP 275 >= target 235 (fcst 19.0/d x 11d + SS 26); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-26,C-303,25,0,97,0,0,153,250,241,26,WAIT,0,14.55,WAIT: IP 250 >= target 241 (fcst 19.6/d x 11d + SS 26); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-27,C-303,21,0,76,0,0,238,229,260,26,ORDER,85,36.4,ORDER 85: IP 229 < target 260 (fcst 21.2/d x 11d + SS 26); stockout projected in 11d; need 31 -> raised to EOQ lot 84; arrives 2025-04-06
+2025-03-28,C-303,11,0,65,0,0,238,303,259,26,WAIT,0,9.75,WAIT: IP 303 >= target 259 (fcst 21.1/d x 11d + SS 26); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-29,C-303,18,0,47,0,0,238,285,227,28,WAIT,0,7.05,WAIT: IP 285 >= target 227 (fcst 18.1/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-30,C-303,13,76,110,0,0,162,272,227,28,WAIT,0,16.5,WAIT: IP 272 >= target 227 (fcst 18.1/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-03-31,C-303,16,0,94,0,0,162,256,209,27,WAIT,0,14.1,WAIT: IP 256 >= target 209 (fcst 16.6/d x 11d + SS 27); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-01,C-303,24,0,70,0,0,162,232,206,25,WAIT,0,10.5,WAIT: IP 232 >= target 206 (fcst 16.4/d x 11d + SS 25); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-02,C-303,21,0,49,0,0,241,211,232,26,ORDER,79,32.35,ORDER 79: IP 211 < target 232 (fcst 18.7/d x 11d + SS 26); no stockout projected in next 11d; need 21 -> raised to EOQ lot 79; arrives 2025-04-12
+2025-04-03,C-303,15,77,111,0,0,164,275,239,26,WAIT,0,16.65,WAIT: IP 275 >= target 239 (fcst 19.4/d x 11d + SS 26); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-04,C-303,14,0,97,0,0,164,261,226,27,WAIT,0,14.55,WAIT: IP 261 >= target 226 (fcst 18.1/d x 11d + SS 27); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-05,C-303,18,0,79,0,0,164,243,212,27,WAIT,0,11.85,WAIT: IP 243 >= target 212 (fcst 16.8/d x 11d + SS 27); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-06,C-303,14,85,150,0,0,79,229,216,27,WAIT,0,22.5,WAIT: IP 229 >= target 216 (fcst 17.2/d x 11d + SS 27); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-07,C-303,16,0,134,0,0,79,213,204,26,WAIT,0,20.1,WAIT: IP 213 >= target 204 (fcst 16.2/d x 11d + SS 26); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-08,C-303,20,0,114,0,0,153,193,204,26,ORDER,74,42.1,ORDER 74: IP 193 < target 204 (fcst 16.2/d x 11d + SS 26); no stockout projected in next 11d; need 11 -> raised to EOQ lot 73; arrives 2025-04-18
+2025-04-09,C-303,23,0,91,0,0,153,244,215,25,WAIT,0,13.65,WAIT: IP 244 >= target 215 (fcst 17.3/d x 11d + SS 25); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-10,C-303,21,0,70,0,0,233,223,235,26,ORDER,80,35.5,ORDER 80: IP 223 < target 235 (fcst 19.0/d x 11d + SS 26); no stockout projected in next 11d; need 12 -> raised to EOQ lot 80; arrives 2025-04-20
+2025-04-11,C-303,10,0,60,0,0,233,293,242,26,WAIT,0,9.0,WAIT: IP 293 >= target 242 (fcst 19.6/d x 11d + SS 26); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-12,C-303,20,79,119,0,0,154,273,212,28,WAIT,0,17.85,WAIT: IP 273 >= target 212 (fcst 16.7/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-13,C-303,19,0,100,0,0,154,254,223,28,WAIT,0,15.0,WAIT: IP 254 >= target 223 (fcst 17.7/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-14,C-303,21,0,79,0,0,154,233,227,28,WAIT,0,11.85,WAIT: IP 233 >= target 227 (fcst 18.1/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-15,C-303,25,0,54,0,0,234,208,237,28,ORDER,80,33.1,ORDER 80: IP 208 < target 237 (fcst 19.0/d x 11d + SS 28); stockout projected in 11d; need 29 -> raised to EOQ lot 80; arrives 2025-04-25
+2025-04-16,C-303,11,0,43,0,0,234,277,257,29,WAIT,0,6.45,WAIT: IP 277 >= target 257 (fcst 20.8/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-17,C-303,17,0,26,0,0,234,260,227,31,WAIT,0,3.9,WAIT: IP 260 >= target 227 (fcst 17.8/d x 11d + SS 31); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-18,C-303,22,74,78,0,0,160,238,224,30,WAIT,0,11.7,WAIT: IP 238 >= target 224 (fcst 17.6/d x 11d + SS 30); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-19,C-303,13,0,65,0,0,240,225,238,30,ORDER,80,34.75,ORDER 80: IP 225 < target 238 (fcst 18.9/d x 11d + SS 30); no stockout projected in next 11d; need 13 -> raised to EOQ lot 79; arrives 2025-04-29
+2025-04-20,C-303,25,80,120,0,0,160,280,219,30,WAIT,0,18.0,WAIT: IP 280 >= target 219 (fcst 17.1/d x 11d + SS 30); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-21,C-303,21,0,99,0,0,160,259,246,32,WAIT,0,14.85,WAIT: IP 259 >= target 246 (fcst 19.5/d x 11d + SS 32); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-22,C-303,23,0,76,0,0,242,236,251,31,ORDER,82,36.4,ORDER 82: IP 236 < target 251 (fcst 19.9/d x 11d + SS 31); no stockout projected in next 11d; need 15 -> raised to EOQ lot 82; arrives 2025-05-02
+2025-04-23,C-303,17,0,59,0,0,242,301,261,32,WAIT,0,8.85,WAIT: IP 301 >= target 261 (fcst 20.9/d x 11d + SS 32); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-24,C-303,23,0,36,0,0,242,278,248,31,WAIT,0,5.4,WAIT: IP 278 >= target 248 (fcst 19.7/d x 11d + SS 31); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-25,C-303,24,80,92,0,0,246,254,259,32,ORDER,84,38.8,ORDER 84: IP 254 < target 259 (fcst 20.7/d x 11d + SS 32); no stockout projected in next 11d; need 5 -> raised to EOQ lot 83; arrives 2025-05-05
+2025-04-26,C-303,21,0,71,0,0,246,317,268,29,WAIT,0,10.65,WAIT: IP 317 >= target 268 (fcst 21.7/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-27,C-303,21,0,50,0,0,246,296,266,29,WAIT,0,7.5,WAIT: IP 296 >= target 266 (fcst 21.5/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-28,C-303,21,0,29,0,0,246,275,263,29,WAIT,0,4.35,WAIT: IP 275 >= target 263 (fcst 21.3/d x 11d + SS 29); no stockout projected in next 11d; ordering now would only add holding cost
+2025-04-29,C-303,16,80,93,0,0,251,259,262,28,ORDER,85,38.95,ORDER 85: IP 259 < target 262 (fcst 21.2/d x 11d + SS 28); no stockout projected in next 11d; need 3 -> raised to EOQ lot 84; arrives 2025-05-09
+2025-04-30,C-303,19,0,74,0,0,251,325,244,28,WAIT,0,11.1,WAIT: IP 325 >= target 244 (fcst 19.7/d x 11d + SS 28); no stockout projected in next 11d; ordering now would only add holding cost
